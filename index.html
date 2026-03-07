@@ -1,211 +1,316 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vai Dar Boa Oficial - Banca Vai Dar Boa | Apostas com Pix Rápido</title>
+    <meta name="description" content="Acesse AGORA a Banca Vai Dar Boa Oficial ✓ Jogo do Bicho, Cassino e Bingo com bônus de 25% na 1ª recarga. Saque via Pix SEM TAXA e em segundos. Plataforma 100% segura e oficial.">
+    <meta name="keywords" content="vai dar boa, banca vai dar boa, vai dar boa oficial, banca vai dar boa oficial, jogo do bicho vai dar boa, cassino vai dar boa, bingo vai dar boa, apostas vai dar boa, pix vai dar boa, vai dar boa login, banca vai dar boa pix, sorte club vai dar boa">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Vai Dar Boa">
+    <meta name="language" content="pt-BR">
+    <link rel="canonical" href="https://vaidarboa.net.br/">
+    <link rel="icon" type="image/png" href="icon.png">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Vai Dar Boa Oficial - Banca Vai Dar Boa">
+    <meta property="og:description" content="Plataforma oficial de apostas com Jogo do Bicho, Cassino e Bingo. Bônus 25% + Pix instantâneo. Acesse agora com total segurança!">
+    <meta property="og:image" content="https://vaidarboa.net.br/icon.png">
+    <meta property="og:url" content="https://vaidarboa.net.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Vai Dar Boa Oficial">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vai Dar Boa Oficial - Banca Vai Dar Boa">
+    <meta name="twitter:description" content="Acesse a banca oficial com bônus de 25% e saque via Pix sem taxa. Jogo do Bicho, Cassino e Bingo em um só lugar!">
+    <meta name="twitter:image" content="https://vaidarboa.net.br/icon.png">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Vai Dar Boa Oficial",
+      "url": "https://vaidarboa.net.br",
+      "description": "Plataforma oficial de apostas com Jogo do Bicho, Cassino e Bingo. Bônus de 25% na primeira recarga e saque via Pix instantâneo."
+    }
+    </script>
 
-<title>Vai Dar Boa</title>
-<meta name="description" content="Vai Dar Boa - Plataforma oficial. Acesse agora a Banca Vai Dar Boa com segurança e rapidez.">
-<meta name="keywords" content="vai dar boa, banca vai dar boa, vai dar boa oficial">
-<meta name="robots" content="index, follow">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 
-<link rel="icon" type="image/png" href="icon.png">
+        * { margin:0; padding:0; box-sizing:border-box; }
+        html, body {
+            width:100%;
+            height:100%;
+            overflow:hidden;
+            font-family:'Inter', system-ui, sans-serif;
+            background:#000;
+        }
+        iframe {
+            width:100%;
+            height:100%;
+            border:none;
+            display:block;
+        }
 
-<meta property="og:title" content="Vai Dar Boa">
-<meta property="og:description" content="Acesse agora a plataforma oficial Vai Dar Boa.">
-<meta property="og:image" content="https://vaidarboa.net.br/icon.png">
-<meta property="og:type" content="website">
+        /* MENU PRINCIPAL */
+        .menu-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #1e40af, #3b82f6);
+            color: white;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            cursor: pointer;
+            z-index: 9999;
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+            transition: all 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box;}
+        .menu-btn:hover {
+            transform: translateX(-50%) scale(1.09);
+            box-shadow: 0 12px 30px rgba(59, 130, 246, 0.5);
+        }
 
-html,body{
-width:100%;
-height:100%;
-overflow:hidden;
-font-family:Arial, sans-serif;
-}
+        .menu-btn.open {
+            background: linear-gradient(145deg, #ef4444, #f87171);
+            transform: translateX(-50%) rotate(90deg) scale(1.05);
+            box-shadow: 0 12px 30px rgba(239, 68, 68, 0.45);
+        }
 
-iframe{
-width:100%;
-height:100%;
-border:none;
-}
+        /* GADGET */
+        .gadget {
+            position: fixed;
+            bottom: 90px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            padding: 10px 22px;
+            border-radius: 9999px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: none;
+            gap: 20px;
+            z-index: 9998;
+            align-items: center;
+        }
 
-/* MENU AZUL */
-.menu-btn{
-position:fixed;
-bottom:20px;
-left:50%;
-transform:translateX(-50%);
-width:65px;
-height:65px;
-border-radius:50%;
-background:#007bff;
-color:#fff;
-font-size:26px;
-border:none;
-cursor:pointer;
-z-index:999;
-box-shadow:0 5px 15px rgba(0,0,0,0.3);
-}
+        .circle-btn {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border: none;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+        }
 
-/* GADGET */
-.gadget{
-position:fixed;
-bottom:95px;
-left:50%;
-transform:translateX(-50%);
-background:#007bff;
-padding:15px 30px;
-border-radius:30px;
-display:none;
-gap:25px;
-z-index:999;
-align-items:center;
-}
+        .circle-btn:hover {
+            transform: translateY(-4px) scale(1.12);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+        }
 
-/* BOTÕES REDONDOS */
-.circle-btn{
-width:60px;
-height:60px;
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-cursor:pointer;
-border:none;
-background:#fff;
-overflow:hidden;
-}
+        .whatsapp {
+            background: linear-gradient(135deg, #25D366, #128C7E); /* Verde oficial WhatsApp */
+        }
 
-/* WHATSAPP */
-.whatsapp{
-background:#25D366;
-}
+        .whatsapp svg {
+            width: 28px;
+            height: 28px;
+            fill: white;
+        }
 
-.whatsapp svg{
-width:28px;
-height:28px;
-fill:#fff;
-}
+        .sorte {
+            background: #0f172a;
+            padding: 3px;
+        }
 
-/* IMAGEM SORTE */
-.sorte img{
-width:100%;
-height:100%;
-object-fit:cover;
-}
+        .sorte img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
 
-/* AJUDA */
-.help{
-font-size:28px;
-font-weight:bold;
-color:#007bff;
-}
+        .help {
+            background: white;
+            color: #1e40af;
+            font-size: 28px;
+            font-weight: 700;
+            box-shadow: 0 6px 15px rgba(30, 64, 175, 0.25);
+        }
 
-/* MODAL */
-.modal{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background:rgba(0,0,0,0.8);
-display:none;
-justify-content:center;
-align-items:center;
-z-index:1000;
-}
+        .help:hover {
+            color: #3b82f6;
+        }
 
-.modal-content{
-position:relative;
-max-width:90%;
-max-height:90%;
-}
+        /* Modal */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.85);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            backdrop-filter: blur(12px);
+        }
 
-.modal img{
-width:100%;
-height:auto;
-border-radius:12px;
-}
+        .modal-content {
+            position: relative;
+            max-width: 92%;
+            max-height: 92%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 70px rgba(0,0,0,0.4);
+        }
 
-.close{
-position:absolute;
-top:-15px;
-right:-15px;
-background:red;
-color:#fff;
-border:none;
-width:32px;
-height:32px;
-border-radius:50%;
-cursor:pointer;
-font-weight:bold;
-}
-</style>
+        .modal img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 20px;
+        }
 
+        .close {
+            position: absolute;
+            top: -18px;
+            right: -18px;
+            background: #ff3b5c;
+            color: white;
+            border: none;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 8px 20px rgba(255,59,92,0.4);
+            transition: all 0.2s;
+        }
+
+        .close:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes gadgetAppear {
+            from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+            to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+        }
+
+        .gadget.visible {
+            display: flex !important;
+            animation: gadgetAppear 0.35s ease-out forwards;
+        }
+    </style>
 </head>
-
 <body>
 
-<iframe 
-src="https://app.bancavaidarboa.club/pr/dnEq8Ahj"
-allow="accelerometer; autoplay; camera; clipboard-write; encrypted-media; fullscreen; geolocation; gyroscope; microphone; payment"
-allowfullscreen>
-</iframe>
+    <iframe 
+        src="https://app.bancavaidarboa.club/pr/dnEq8Ahj"
+        allow="accelerometer; autoplay; camera; clipboard-write; encrypted-media; fullscreen; geolocation; gyroscope; microphone; payment"
+        allowfullscreen>
+    </iframe>
 
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <!-- Botão menu -->
+    <button id="menuBtn" class="menu-btn" aria-label="Abrir menu">
+        <span id="menuIcon">☰</span>
+    </button>
 
-<div class="gadget" id="gadget">
+    <!-- Gadget -->
+    <div id="gadget" class="gadget">
+        <button onclick="abrirWhats()" class="circle-btn whatsapp" aria-label="Falar no WhatsApp">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+        </button>
 
-<button class="circle-btn whatsapp" onclick="abrirWhats()">
-<svg viewBox="0 0 32 32">
-<path fill="#FFFFFF" d="M19.11 17.42c-.27-.13-1.58-.78-1.83-.87-.25-.09-.43-.13-.61.13-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.13-1.14-.42-2.18-1.33-.8-.72-1.34-1.6-1.5-1.87-.16-.27-.02-.41.12-.54.13-.13.27-.32.4-.48.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.61-1.48-.83-2.02-.22-.53-.45-.46-.61-.47-.16-.01-.34-.01-.52-.01-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.27s.97 2.63 1.11 2.82c.13.18 1.91 2.91 4.63 4.08.65.28 1.16.44 1.55.57.65.21 1.24.18 1.7.11.52-.08 1.58-.65 1.8-1.28.22-.63.22-1.17.15-1.28-.07-.11-.25-.18-.52-.31z"/>
-<path fill="#FFFFFF" d="M16.02 3C9.39 3 4 8.39 4 15.02c0 2.2.58 4.34 1.69 6.21L4 29l7.99-1.66c1.81.99 3.86 1.52 5.97 1.52 6.63 0 12.02-5.39 12.02-12.02S22.65 3 16.02 3zm0 21.8c-1.91 0-3.78-.51-5.42-1.47l-.39-.23-4.74.98 1-4.61-.25-.4c-1.04-1.64-1.59-3.54-1.59-5.49 0-5.83 4.75-10.58 10.58-10.58s10.58 4.75 10.58 10.58-4.75 10.58-10.58 10.58z"/>
-</svg>
-</button>
+        <button onclick="abrirSorte()" class="circle-btn sorte" aria-label="Acessar Sorte Club">
+            <img src="sorte.png" alt="Sorte Club">
+        </button>
 
-<!-- BOTÃO SORTE -->
-<button class="circle-btn sorte" onclick="abrirSorte()">
-<img src="sorte.png" alt="Sorte Club">
-</button>
+        <button onclick="abrirImagem()" class="circle-btn help" aria-label="Ver cotação">
+            ?
+        </button>
+    </div>
 
-<!-- AJUDA -->
-<button class="circle-btn help" onclick="abrirImagem()">?</button>
+    <!-- Modal cotação -->
+    <div id="modal" class="modal" onclick="if(event.target === this) fecharImagem()">
+        <div class="modal-content">
+            <button class="close" onclick="fecharImagem()">×</button>
+            <img src="cotacao.png" alt="Cotação Vai Dar Boa">
+        </div>
+    </div>
 
-</div>
+    <script>
+        function toggleMenu() {
+            const gadget = document.getElementById("gadget");
+            const btn = document.getElementById("menuBtn");
+            const icon = document.getElementById("menuIcon");
 
-<div class="modal" id="modal">
-<div class="modal-content">
-<button class="close" onclick="fecharImagem()">X</button>
-<img src="cotacao.png" alt="Cotação Vai Dar Boa">
-</div>
-</div>
+            if (gadget.classList.contains("visible")) {
+                gadget.classList.remove("visible");
+                btn.classList.remove("open");
+                icon.textContent = "☰";
+            } else {
+                gadget.classList.add("visible");
+                btn.classList.add("open");
+                icon.textContent = "×";
+            }
+        }
 
-<script>
-function toggleMenu(){
-var g = document.getElementById("gadget");
-g.style.display = (g.style.display === "flex") ? "none" : "flex";
-}
+        function abrirWhats() {
+            window.open("https://wa.me/5583993370071", "_blank");
+        }
 
-function abrirWhats(){
-window.open("https://wa.me/5583993370071", "_blank");
-}
+        function abrirSorte() {
+            window.open("https://app.sorteclub.com/pr/uLjK7Sh8", "_blank");
+        }
 
-function abrirSorte(){
-window.open("https://app.sorteclub.com/pr/uLjK7Sh8", "_blank");
-}
+        function abrirImagem() {
+            document.getElementById("modal").style.display = "flex";
+        }
 
-function abrirImagem(){
-document.getElementById("modal").style.display = "flex";
-}
+        function fecharImagem() {
+            document.getElementById("modal").style.display = "none";
+        }
 
-function fecharImagem(){
-document.getElementById("modal").style.display = "none";
-}
-</script>
+        // Fechar modal com ESC
+        document.addEventListener('keydown', e => {
+            if (e.key === "Escape") {
+                document.getElementById("modal").style.display = "none";
+            }
+        });
 
+        // Fechar gadget ao clicar fora
+        document.addEventListener('click', e => {
+            const gadget = document.getElementById("gadget");
+            const btn = document.getElementById("menuBtn");
+            if (gadget.classList.contains("visible") && 
+                !gadget.contains(e.target) && 
+                !btn.contains(e.target)) {
+                toggleMenu();
+            }
+        });
+
+        // Evento do botão principal
+        document.getElementById("menuBtn").addEventListener("click", toggleMenu);
+    </script>
 </body>
 </html>
